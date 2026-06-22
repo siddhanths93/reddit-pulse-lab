@@ -1,0 +1,9 @@
+.venv/
+.venv1/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.idea/workspace.xml
+data/_uploaded_tmp.json
